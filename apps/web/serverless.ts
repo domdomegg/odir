@@ -27,7 +27,7 @@ const serverlessConfiguration: AWS = {
     ],
   },
   plugins: [
-    'serverless-s3-sync',
+    './serverless-plugins/s3-sync',
   ],
   provider: {
     name: 'aws',
