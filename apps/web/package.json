@@ -22,6 +22,7 @@
     "node": ">=22"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1200.0",
     "@heroicons/react": "^1.0.4",
     "@odir/eslint-config": "*",
     "@odir/server": "*",
@@ -53,8 +54,11 @@
     "haversine-distance": "^1.2.1",
     "jsdom": "^31.3.0",
     "jsonexport": "^3.2.0",
+    "mime": "^4.1.2",
+    "minimatch": "^10.2.6",
     "next": "^15.5.29",
     "oidc-client": "^1.11.5",
+    "osls": "^3.76.1",
     "p-debounce": "^2.1.0",
     "postcss": "^8.5.23",
     "react": "^18.2.0",
@@ -64,8 +68,6 @@
     "react-markdown": "^8.0.7",
     "react-select": "^5.7.4",
     "react-timeago": "^7.1.0",
-    "osls": "^3.76.1",
-    "serverless-s3-sync": "^3.4.0",
     "shx": "^0.3.4",
     "tailwindcss": "^3.0.7",
     "ts-node": "^10.9.1",
